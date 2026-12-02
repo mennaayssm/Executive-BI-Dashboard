@@ -4,7 +4,9 @@
 This project is an interactive Business Intelligence Dashboard built using Python, Streamlit, Pandas, and Plotly.
 
 It analyzes the Sample Superstore dataset to help understand business performance through sales, profit, quantity, and discount metrics.
+## Live Dashboard
 
+[Open Executive BI Dashboard](https://executive-bi-dashboard-cvu95grcfsbskkwkwaumww.streamlit.app/)
 ## Features
 - Interactive filters for Region, Category, and Segment.
 - KPI cards displaying key business metrics.
