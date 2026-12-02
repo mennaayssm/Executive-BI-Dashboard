@@ -39,5 +39,4 @@ Sample Superstore Dataset.
 3. Monitor discount levels to improve overall profitability.
 
 
-## Live Dashboard
-Deployment link will be added here.
+
