@@ -8,10 +8,9 @@ It analyzes the Sample Superstore dataset to help understand business performanc
 
 [Open Executive BI Dashboard](https://executive-bi-dashboard-cvu95grcfsbskkwkwaumww.streamlit.app/)
 ## Dashboard Screenshots
-![Dashboard Screenshot 1](Screenshots/Screenshot%202026-12-03%20015055.png)
+![Dashboard Screenshot 1](screenshots/Screenshot%202026-12-03%20015055.png)
 
-![Dashboard Screenshot 2](Screenshots/Screenshot%202026-12-03%20015319.png)
-
+![Dashboard Screenshot 2](screenshots/Screenshot%202026-12-03%20015319.png)
 ## Features
 - Interactive filters for Region, Category, and Segment.
 - KPI cards displaying key business metrics.
